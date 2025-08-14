@@ -7,6 +7,11 @@ __pycache__/
 *.so
 
 # Distribution / packaging
+.venv/
+construction.json
+deconstruction.json
+int-data.txt
+str-data.txt
 .Python
 build/
 develop-eggs/
