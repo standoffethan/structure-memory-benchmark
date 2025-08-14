@@ -12,7 +12,7 @@
 ### Destruction
 <div style="display: flex">
   <p><strong>First, a warning: avoid pop(0) for large datasets, at all cost.</strong> </p> 
-  <p> While not depicted here (as they wouldve taken up the whole pie chart), .pop(0) on a list was 50x slower than the rest, combined. Besides from that, obviously .pop() methods were the slowest, with the exception of an anomaly--2D Lists. Popping outer and innermost elements of 2D Lists was speedy in comparison to the other methods, notably being even faster than bulk clear methods for sets and dictionaries.</p>
+  <p> While not depicted here (as they wouldve taken up the whole pie chart), .pop(0) on a list was 50x slower than the rest, combined. Besides from that, obviously .pop() methods were the slowest, with the exception of an anomaly--2D Lists. .pop(0) on innermost elements of 2D Lists was speedy in comparison to the other methods, notably being even faster than bulk clear methods for sets and dictionaries.</p>
   <img src="./img/deconstructors_chart.png">
 </div>
  
